@@ -1,0 +1,8 @@
+{
+  "name": "McD Concept App",
+  "description": "A high-converting, modern McDonald's concept web application focused on online ordering, app downloads, and offers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
